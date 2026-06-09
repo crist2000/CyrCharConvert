@@ -19,7 +19,7 @@ btn_actions = {"Convert": doConvert, "Clear": doClear}
 main_form = gui.make_main(main_window_size, main_window_name, bg_color, False)
 
 #GUI elements
-gui.Label(main_form, "y ya yo yu shh ' '' je > ы я ё ю щ ь ъ э", bg_color, start_Xpos, start_Ypos, label_font)
+gui.Label(main_form, "y ja jo ju shh ' '' je > ы я ё ю щ ь ъ э", bg_color, start_Xpos, start_Ypos, label_font)
 
 txt_ltn = gui.Text(main_form, bg_color, start_Xpos + txt_Xoffset, start_Ypos + txt_Yoffset[0], text_font)
 txt_cyr = gui.Text(main_form, bg_color, start_Xpos + txt_Xoffset, start_Ypos + txt_Yoffset[1], text_font)
